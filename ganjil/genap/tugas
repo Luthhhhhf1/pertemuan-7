@@ -1,0 +1,43 @@
+def fibonacci(n):
+    if n <= 1:
+        return n
+    else:
+        return fibonacci(n - 1) + fibonacci(n - 2)
+
+
+def perkalian(a, b):
+    return a * b
+
+
+def main():
+    while True:
+        print("\n=== MENU ===")
+        print("1. Barisan Fibonacci")
+        print("2. Perkalian")
+        print("0. Keluar")
+
+        option = int(input("Pilih menu: "))
+
+        if option == 1:
+            n = int(input("Masukkan jumlah suku: "))
+            print(f"Barisan Fibonacci sebanyak {n} suku:")
+
+            for i in range(n):
+                print(fibonacci(i), end=" ")
+            print()
+
+        elif option == 2:
+            a = int(input("Masukkan bilangan pertama: "))
+            b = int(input("Masukkan bilangan kedua: "))
+            print(f"Hasil: {a} x {b} = {perkalian(a, b)}")
+
+        elif option == 0:
+            print("Program selesai.")
+            break
+
+        else:
+            print("Pilihan tidak valid!")
+
+
+if __name__ == "__main__":
+    main()
